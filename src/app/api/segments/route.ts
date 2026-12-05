@@ -2,8 +2,6 @@ import { createSegment, listSegments, logAuditEvent } from "@/lib/data";
 import { errorResponse } from "@/lib/http";
 import { segmentCreateSchema } from "@/lib/validation";
 
-export const runtime = "nodejs";
-
 export async function GET() {
   try {
     return Response.json({ segments: await listSegments() });

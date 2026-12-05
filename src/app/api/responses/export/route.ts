@@ -2,8 +2,6 @@ import { listResponses, listSegments, listSurveys } from "@/lib/data";
 import { errorResponse } from "@/lib/http";
 import { responseQuerySchema } from "@/lib/validation";
 
-export const runtime = "nodejs";
-
 const csvCell = (value: string | number) => {
   const raw = String(value);
   const safe = typeof value === "string" && /^[=+\-@\t\r]/.test(raw) ? `'${raw}` : raw;

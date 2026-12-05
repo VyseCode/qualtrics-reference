@@ -40,7 +40,7 @@ export async function updateSurvey(
   const document = await SurveyModel.findByIdAndUpdate(
     id,
     { $set: input },
-    { new: true, runValidators: true },
+    { returnDocument: "after", runValidators: true },
   ).exec();
   return document ? surveyRecord(document.toObject() as MongoSurvey) : null;
 }
@@ -126,7 +126,7 @@ export async function saveSettings(settings: WorkspaceSettings): Promise<void> {
   await SettingsModel.findByIdAndUpdate(
     "workspace-default",
     { $set: settings, $setOnInsert: { _id: "workspace-default" } },
-    { upsert: true, new: true, runValidators: true, setDefaultsOnInsert: true },
+    { upsert: true, returnDocument: "after", runValidators: true, setDefaultsOnInsert: true },
   ).exec();
 }
 

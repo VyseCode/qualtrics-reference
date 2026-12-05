@@ -2,8 +2,6 @@ import { createSurvey, listSurveys, logAuditEvent } from "@/lib/data";
 import { errorResponse } from "@/lib/http";
 import { surveyCreateSchema } from "@/lib/validation";
 
-export const runtime = "nodejs";
-
 export async function GET() {
   try {
     return Response.json({ surveys: await listSurveys() });

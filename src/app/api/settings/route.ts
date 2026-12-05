@@ -2,8 +2,6 @@ import { getSettings, logAuditEvent, saveSettings } from "@/lib/data";
 import { errorResponse } from "@/lib/http";
 import { settingsUpdateSchema } from "@/lib/validation";
 
-export const runtime = "nodejs";
-
 export async function GET() {
   try {
     return Response.json({ settings: await getSettings() });

@@ -9,6 +9,7 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test src/lib/*.test.ts",
+    "smoke": "node scripts/smoke.mjs",
     "seed": "tsx scripts/seed.ts"
   },
   "dependencies": {

@@ -34,4 +34,6 @@ npm test
 npm run build
 ```
 
+For an end-to-end browser and API pass, start the production server with `npm run start` in one terminal and run `npm run smoke` in another. The smoke script uses the local Chrome binary and creates fictional simulation responses.
+
 The health endpoint is `GET /api/health`. API handlers are explicit under `src/app/api/`; data access and validation logic lives in `src/lib/`.

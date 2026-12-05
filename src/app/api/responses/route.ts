@@ -2,8 +2,6 @@ import { listResponses } from "@/lib/data";
 import { errorResponse } from "@/lib/http";
 import { responseQuerySchema } from "@/lib/validation";
 
-export const runtime = "nodejs";
-
 export async function GET(request: Request) {
   try {
     const url = new URL(request.url);

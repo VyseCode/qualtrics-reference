@@ -1,8 +1,6 @@
 import { connectToDatabase } from "@/lib/db";
 import { ResponseModel, SurveyModel } from "@/lib/models";
 
-export const runtime = "nodejs";
-
 export async function GET() {
   try {
     await connectToDatabase();

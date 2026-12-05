@@ -4,8 +4,6 @@ import { errorResponse } from "@/lib/http";
 import { makeSimulatedResponses } from "@/lib/simulation";
 import { simulationSchema } from "@/lib/validation";
 
-export const runtime = "nodejs";
-
 export async function POST(request: Request) {
   try {
     const input = simulationSchema.parse(await request.json());

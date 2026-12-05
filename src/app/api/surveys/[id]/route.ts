@@ -2,8 +2,6 @@ import { getSurvey, logAuditEvent, updateSurvey } from "@/lib/data";
 import { errorResponse } from "@/lib/http";
 import { surveyUpdateSchema } from "@/lib/validation";
 
-export const runtime = "nodejs";
-
 type RouteContext = { params: Promise<{ id: string }> };
 
 export async function GET(_request: Request, context: RouteContext) {
